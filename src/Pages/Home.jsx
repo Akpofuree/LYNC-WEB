@@ -11,7 +11,7 @@ import Footer from '../components/layout/Footer';
 export default function Home() {
   return (
     <div
-      className="min-h-screen bg-cover bg-center bg-no-repeat w-full pt-4"
+      className="min-h-screen bg-cover bg-center bg-no-repeat w-full"
       style={{
         backgroundImage: `url(${bgImage})`,
         backgroundAttachment: 'fixed',

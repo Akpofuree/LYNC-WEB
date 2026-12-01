@@ -108,15 +108,13 @@ const sections = [
 export default function Privacy() {
   return (
     <div
-      className="min-h-screen bg-cover bg-center bg-no-repeat w-full pt-4 flex flex-col"
+      className="min-h-screen bg-cover bg-center bg-no-repeat w-full flex flex-col"
       style={{
         backgroundImage: `url(${bgImage})`,
         backgroundAttachment: 'fixed',
       }}
     >
-      <div className="pt-4">
-        <AboutNavbar />
-      </div>
+      <AboutNavbar />
 
       <main className="flex-1 px-4 py-2 md:px-8 md:py-10">
         <h1 className="text-center leading-[150%] text-32px md:text-40px font-bold my-6 lg:mb-2">

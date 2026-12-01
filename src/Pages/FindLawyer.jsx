@@ -5,15 +5,13 @@ import AboutNavbar from '../components/layout/AboutNavbar';
 export default function Privacy() {
   return (
     <div
-      className="min-h-screen w-full bg-cover bg-center bg-no-repeat flex flex-col pt-4"
+      className="min-h-screen w-full bg-cover bg-center bg-no-repeat flex flex-col"
       style={{
         backgroundImage: `url(${bgImage})`,
         backgroundAttachment: 'fixed',
       }}
     >
-      <div className="pt-4">
-        <AboutNavbar />
-      </div>
+      <AboutNavbar />
 
       <main className="flex-1 flex items-center justify-center px-4 py-10">
         <section className="relative w-full max-w-6xl min-h-[65vh] flex items-center justify-center overflow-hidden">

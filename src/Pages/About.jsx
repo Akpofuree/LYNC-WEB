@@ -7,7 +7,7 @@ import CoreValuesSection from '../Sections/CoreValues';
 export default function About() {
   return (
     <div
-      className="min-h-screen bg-cover bg-center bg-no-repeat w-full pt-4"
+      className="min-h-screen bg-cover bg-center bg-no-repeat w-full"
       style={{
         backgroundImage: `url(${bgImage})`,
         backgroundAttachment: 'fixed',

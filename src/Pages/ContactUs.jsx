@@ -5,15 +5,13 @@ import bgImage from '../assets/images/radiant-bg.jpg';
 export default function ContactUs() {
   return (
     <div
-      className="min-h-screen bg-cover bg-center bg-no-repeat w-full pt-4 flex flex-col"
+      className="min-h-screen bg-cover bg-center bg-no-repeat w-full flex flex-col"
       style={{
         backgroundImage: `url(${bgImage})`,
         backgroundAttachment: 'fixed',
       }}
     >
-      <div className="pt-4">
-        <AboutNavbar />
-      </div>
+      <AboutNavbar />
 
       <main className="flex-1 flex items-center justify-center px-4 py-10">
         <div className="w-full max-w-3xl rounded-[20px] bg-[#f5a210]/14 backdrop-blur-[2px] px-6 py-8 md:px-10 md:py-10 shadow-[0_10px_40px_rgba(34,30,87,0.08)]">
